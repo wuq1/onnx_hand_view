@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	
+  <PropertyGroup>
+    <!-- Select the framework(s) you wish to target.
+        Rhino 8 Windows: net48, net7.0, net7.0-windows, net7.0-windows10.0.22000.0, etc
+        Rhino 8 Mac: net7.0, net7.0-macos, net7.0-macos12.0, etc
+    -->
+    <TargetFrameworks>net7.0;net48</TargetFrameworks>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <TargetExt>.rhp</TargetExt>
+    <NoWarn>NU1701</NoWarn>
+  </PropertyGroup>
+  
+  <PropertyGroup>
+    <!-- Specifies information for Assembly, Yak, and GH2 PlugIn Info -->
+    <Version>1.0</Version>
+    <Title>view</Title>
+    <Company>view Authors</Company>
+    <Description>Description of view</Description>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <PackageReference Include="Grasshopper2" Version="2.0.9225-wip.14825" ExcludeAssets="runtime" />
+    <PackageReference Include="NAudio" Version="2.2.1" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <EmbeddedResource Include="Icons\*.ghicon" />
+    <EmbeddedResource Include="Icons\*.ico" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <Reference Include="C_sawapan_media">
+      <HintPath>..\..\..\..\Downloads\fireflybuild10067-rhino-4\Firefly_Build 1.0067\Firefly Installation\C_sawapan_media.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
